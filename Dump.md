@@ -5,4 +5,16 @@ https://www.zobodat.at/pdf/Spixiana_033_0171-0194.pdf
 https://www.vliz.be/nl/imis?dasid=8195&doiid=779  
   
 Marine biodiversity discovery: the metrics of new species descriptions  
-https://doi.org/10.3389/fmars.2023.929989
+https://doi.org/10.3389/fmars.2023.929989  
+  
+Torkov A (2023) Senckenberg becomes the official partner of the IUCN Red List. Natur, Forschung, Museum - Das Senckenberg Wissenschaftsmagazin 4–6:84–85.  
+  
+Online Video: Sigwart JD, Chen C, Tilic E, Vences M, Riehl T (2023) BioEssays: Why is there no service to support taxonomy? WBLifeSciences YouTube Channel. Watch it [here](https://www.youtube.com/watch?v=E8q3KJor_F8)
+Abstract to the aforementioned paper can be found [here](https://onlinelibrary.wiley.com/doi/10.1002/bies.202300070)
+  
+SOSA has expanded its voice to more social media platforms! Follow us on:
+        Instagram: https://www.instagram.com/oceanspecies/
+        Facebook: https://www.facebook.com/profile.php?id=100092635646723
+        LinkedIn: https://www.linkedin.com/company/senckenberg-ocean-species-alliance
+        Twitter: @oceanspecies_
+        Threads: [@oceanspecies@threads.net](mailto:@oceanspecies@threads.net)

@@ -7,6 +7,9 @@ https://www.vliz.be/nl/imis?dasid=8195&doiid=779
 Marine biodiversity discovery: the metrics of new species descriptions  
 https://doi.org/10.3389/fmars.2023.929989  
   
+NFDI4BIOIMAGE - a consortium in the National Research Data Infrastructure  
+https://nfdi4bioimage.de/en/start/  
+  
 Torkov A (2023) Senckenberg becomes the official partner of the IUCN Red List. Natur, Forschung, Museum - Das Senckenberg Wissenschaftsmagazin 4–6:84–85.  
   
 Online Video: Sigwart JD, Chen C, Tilic E, Vences M, Riehl T (2023) BioEssays: Why is there no service to support taxonomy? WBLifeSciences YouTube Channel. Watch it [here](https://www.youtube.com/watch?v=E8q3KJor_F8)

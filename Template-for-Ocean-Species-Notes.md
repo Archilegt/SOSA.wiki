@@ -1,0 +1,20 @@
+## Standardization of article classification as per the ARPHA Writing Tool options
+Taxon classification:
+1. Animalia
+  
+Subject classification:  
+1. Aquatic biology: Marine Biota & Ecosystems
+2. Systematics: Taxonomy
+3. Zoology & Animal Biology
+  
+Chronological classification:
+1. Cenozoic
+
+Geographical classification:
+1. Oceans: [List oceans as needed. The Antarctic/Southern Ocean is missing.]
+
+## Standardization of abstract and keywords
+Standardization of the abstract is currently based on:  
+Jayawardena, R.S., Hyde, K.D., Wang, S. et al. Fungal diversity notes 1512–1610: taxonomic and phylogenetic contributions on genera and species of fungal taxa. Fungal Diversity 117, 1–272 (2022). https://doi.org/10.1007/s13225-022-00513-0  
+  
+**Abstract:** This article is the 1st in the Ocean Species Notes series, wherein we report ## taxa distributed in ## phyla, ## classes, ## orders and ## families which are described and illustrated. Taxa in this study were collected from [list of countries/oceans/marine regions/marine habitats]. There are ## new taxa, ## new hosts [if applicable] and new geographical distributions [if applicable] with ## new combination(s) [if applicable]. The ## new species comprise [list of species, names in full]. The new combination(s) [if applicable] is/are (full name). The ## new records on hosts and geographical distribution comprise [list of species, names in full]. All these taxa are supported by morphological and molecular characters/analyses. This article allows the researchers to publish marine species collections which are important for future studies. An updated, accurate and timely report of parasite-host and marine species geography is important. [For OSN 2 and subsequent:] We also provide an updated list of marine taxa published in the previous Ocean Species Notes. In this list, erroneous taxa [if applicable] and synonyms [if applicable] are marked and corrected accordingly.

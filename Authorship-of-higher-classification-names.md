@@ -11,4 +11,4 @@ Last updated: 4.ix.2023
 **References**
 * Martínez-Muñoz, CA (2023): The correct authorship of Arthropoda—A reappraisal. _Integrative Systematics: Stuttgart Contributions to Natural History_,
 6 (1): 1‑8. https://doi.org/10.18476/2023.472723
-* Nielsen, C. (2012): The authorship of higher chordate taxa. _Zoologica Scripta_, 41 (4): 435–436. https://doi.org/10.1111/j.1463-6409.2012.00536.x  
+* Nielsen, C (2012): The authorship of higher chordate taxa. _Zoologica Scripta_, 41 (4): 435–436. https://doi.org/10.1111/j.1463-6409.2012.00536.x  

@@ -2,6 +2,9 @@ _Last updated: 13.ix.2023_
 
 Schwabe E (2010): Illustrated summary of chiton terminology (Mollusca, Polyplacophora). _Spixiana_, 33 (2) 171–194. https://www.zobodat.at/pdf/Spixiana_033_0171-0194.pdf  
   
+Methods for the preparation of chitons for light or scanning electron microscopy are described in Schwabe (2006):  
+Schwabe E (2006): A new species of _Bathylepeta_ Moskalev, 1977 (Mollusca: Gastropoda) from the Weddell Sea, Antarctica. _Zootaxa_, 1297 (1): 37-45. https://doi.org/10.11646/zootaxa.1297.1.4  
+  
 600 randomly selected marine species from WoRMS, described between 2013 and 2017 with metrics extracted from their original descriptions  
 https://www.vliz.be/nl/imis?dasid=8195&doiid=779  
   

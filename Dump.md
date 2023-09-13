@@ -1,5 +1,6 @@
-Illustrated summary of chiton terminology  
-https://www.zobodat.at/pdf/Spixiana_033_0171-0194.pdf  
+_Last updated: 13.ix.2023_
+
+Schwabe E (2010): Illustrated summary of chiton terminology (Mollusca, Polyplacophora). _Spixiana_, 33 (2) 171–194. https://www.zobodat.at/pdf/Spixiana_033_0171-0194.pdf  
   
 600 randomly selected marine species from WoRMS, described between 2013 and 2017 with metrics extracted from their original descriptions  
 https://www.vliz.be/nl/imis?dasid=8195&doiid=779  

@@ -1,7 +1,11 @@
-_Last updated: 13.ix.2023_
+_Last updated: 1.xi.2023_
 
-Schwabe E (2010): Illustrated summary of chiton terminology (Mollusca, Polyplacophora). _Spixiana_, 33 (2) 171-194. https://www.zobodat.at/pdf/Spixiana_033_0171-0194.pdf  
-  
+**Terminology:**
+* Schwabe E (2010): Illustrated summary of chiton terminology (Mollusca, Polyplacophora). _Spixiana_, 33 (2) 171-194. https://www.zobodat.at/pdf/Spixiana_033_0171-0194.pdf
+* Błażewicz-Paszkowycz M, Bamber RN (2007) New apseudomorph tanaidaceans (Crustacea:  Peracarida: Tanaidacea) from Eastern Australia: Apseudidae, Whiteleggiidae, Metapseudidae  and Pagurapseudidae. Memoirs of Museum Victoria 64: 107–148.
+* Esquete P, Cunha MR (2017) The Apseudomorpha (Crustacea: Tanaidacea) of the Gulf of Cadiz and Horseshoe Continental Rise (NE Atlantic): A taxonomic review with new records, species, and ecological data. Zootaxa 4276: 61. https://doi.org/10.11646/zootaxa.4276.1.3
+
+**Methods:**  
 Methods for the preparation of chitons for light or scanning electron microscopy are described in Schwabe (2006):  
 Schwabe E (2006): A new species of _Bathylepeta_ Moskalev, 1977 (Mollusca: Gastropoda) from the Weddell Sea, Antarctica. _Zootaxa_, 1297 (1): 37-45. https://doi.org/10.11646/zootaxa.1297.1.4  
   

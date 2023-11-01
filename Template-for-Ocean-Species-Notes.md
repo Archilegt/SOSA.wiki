@@ -22,4 +22,4 @@ Jayawardena, R.S., Hyde, K.D., Wang, S. et al. Fungal diversity notes 1512–161
 **Keywords:** A few standardized keywords will be used in every article. Additional keywords will be used in single articles when needed.
 
 ## Standardization of introduction
-Section "Table of contents" added as a subsection of the introduction in the ARPHA BDJ template. It is meant to contain the outline of the classification (taxonomic backbone) of the new species in a given OSN.
+**Subsection "Table of contents":** Added as a subsection of the introduction in the ARPHA BDJ template. It is meant to contain the outline of the classification (taxonomic backbone) of the new species in a given OSN.

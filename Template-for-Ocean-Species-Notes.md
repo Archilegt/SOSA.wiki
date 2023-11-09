@@ -1,3 +1,7 @@
+This wiki is meant to guide the work of the Ocean Species Notes guest editor.  
+  
+_Last updated: 9.xi.2023_
+
 ## Standardization of article classification as per the ARPHA Writing Tool options
 **Taxon classification:**
 1. Animalia
@@ -23,3 +27,6 @@ Jayawardena, R.S., Hyde, K.D., Wang, S. et al. Fungal diversity notes 1512–161
 
 ## Standardization of introduction
 **Subsection "Table of contents":** Added as a subsection of the introduction in the ARPHA BDJ template. It is meant to contain the outline of the classification (taxonomic backbone) of the new species in a given OSN.
+
+## Standardization of plate and figure captions
+Figure number, taxon name, life stage, sex. For individual structures, name of the structure, optional statement on whether they were drawn _in situ_ or dissected/detached, view (AC:subjectOrientation, with care, as the approved standard has known but unresolved issues).

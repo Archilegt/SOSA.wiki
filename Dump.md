@@ -11,6 +11,9 @@ _Last updated: 8.xii.2023_
 **Methods:**  
 Methods for the preparation of chitons for light or scanning electron microscopy are described in Schwabe (2006):  
 Schwabe E (2006): A new species of _Bathylepeta_ Moskalev, 1977 (Mollusca: Gastropoda) from the Weddell Sea, Antarctica. _Zootaxa_, 1297 (1): 37-45. https://doi.org/10.11646/zootaxa.1297.1.4  
+
+**Molecular diagnoses:**  
+Huang M-C, Kawai T, Niel L. Bruce NL (2022): A new species of Bathynomus Milne-Edwards, 1879 (Isopoda: Cirolanidae) from the southern Gulf of Mexico with a redescription of Bathynomus jamesi Kou, Chen and Li, 2017 from off Pratas Island, Taiwan, _Journal of Natural History_, 56 (13-16): 885-921. https://doi.org/10.1080/00222933.2022.2086835  
   
 600 randomly selected marine species from WoRMS, described between 2013 and 2017 with metrics extracted from their original descriptions  
 https://www.vliz.be/nl/imis?dasid=8195&doiid=779  

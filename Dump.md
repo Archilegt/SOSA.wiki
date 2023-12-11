@@ -1,4 +1,4 @@
-_Last updated: 8.xii.2023_
+_Last updated: 11.xii.2023_
 
 **Terminology - Mollusca**
 * Schwabe E (2010): Illustrated summary of chiton terminology (Mollusca, Polyplacophora). _Spixiana_, 33 (2) 171-194. https://www.zobodat.at/pdf/Spixiana_033_0171-0194.pdf
@@ -7,6 +7,13 @@ _Last updated: 8.xii.2023_
 * Błażewicz-Paszkowycz M, Bamber RN (2007): New apseudomorph tanaidaceans (Crustacea:  Peracarida: Tanaidacea) from Eastern Australia: Apseudidae, Whiteleggiidae, Metapseudidae and Pagurapseudidae. Memoirs of Museum Victoria 64: 107–148. https://doi.org/10.24199/j.mmv.2007.64.11
 * Esquete P, Cunha MR (2017): The Apseudomorpha (Crustacea: Tanaidacea) of the Gulf of Cadiz and Horseshoe Continental Rise (NE Atlantic): A taxonomic review with new records, species, and ecological data. Zootaxa 4276: 61. https://doi.org/10.11646/zootaxa.4276.1.3
 * Garm A, Watling L (2013): The crustacean integument: setae, setules, and other ornamentation. _Functional morphology and diversity_, 1, pp. 167-198. https://doi.org/10.1093/acprof:osobl/9780195398038.003.0006
+  
+Huang et al. (2022) followed the terminology of body parts from Kensley and Schotte (1989), Keable (2006), Lowry and Dempsey (2006), and Bruce (2009) when (re)describing _Bathynomus_ spp. (Isopoda: Cirolanidae).  
+* Bruce NL (2009): The marine fauna of New Zealand: Isopoda, Aegidae (Crustacea). Wellington: NIWA Biodiversity Memoir. 122:1–252.
+* Huang M-C, Kawai T, Bruce NL (2022): A new species of Bathynomus Milne-Edwards, 1879 (Isopoda: Cirolanidae) from the southern Gulf of Mexico with a redescription of Bathynomus￿jamesi Kou, Chen and Li, 2017 from off Pratas Island, Taiwan, J_ournal of Natural History_, 56 (13-16): 885-921. https://doi.org/10.1080/00222933.2022.2086835
+* Keable SJ. 2006. Taxonomic revision of Natatolana (Crustacea: Isopoda: Cirolanidae). _Rec Aust Mus._, 58 (2) :133–244. https://doi.org/10.3853/j.0067-1975.58.2006.1469
+* Kensley B, Schotte M (1989): Guide to the marine isopod crustaceans of the Caribbean. Washington (DC): Smithsonian Institution Press; p. 308.
+* Lowry JK, Dempsey K (2006): The giant deep-sea scavenger genus Bathynomus (Crustacea, Isopoda, Cirolanidae) in the Indo-West Pacific. In: Richer de Forges B, Justine J-L,editors. Resultats des Campagnes Musortom, Tropical Deep-Sea Benthos, Mém Mus Natl Hist Nat. Paris: Memoires du Museum National d’Histoire Naturalle, Vol. 24. Paris: Publications Scientifiques du Muséum); p. 163–192.
 
 **Methods:**  
 Methods for the preparation of chitons for light or scanning electron microscopy are described in Schwabe (2006):  

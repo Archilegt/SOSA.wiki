@@ -28,5 +28,8 @@ Jayawardena, R.S., Hyde, K.D., Wang, S. et al. Fungal diversity notes 1512–161
 ## Standardization of introduction
 **Subsection "Table of contents":** Added as a subsection of the introduction in the ARPHA BDJ template. It is meant to contain the outline of the classification (taxonomic backbone) of the new species in a given OSN.
 
+## Standardization of distributions
+For standardizing distributions, the [Marine Regions gazetteer](https://www.marineregions.org) can be used. Its purpose is to create a standard, relational list of geographic names, coupled with information and maps of the geographic location of these features. It is used for standardizing distribution geounits in the [World Register of Marine Species (WoRMS)](https://www.marinespecies.org).
+
 ## Standardization of plate and figure captions
 Figure number, taxon name, life stage, sex. For individual structures, name of the structure, optional statement on whether they were drawn _in situ_ or dissected/detached, view (AC:subjectOrientation, with care, as the approved standard has known but unresolved issues).

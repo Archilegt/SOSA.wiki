@@ -1,4 +1,4 @@
-_Last updated: 11.xii.2023_
+_Last updated: 13.iii.2024_
 
 **Terminology - Mollusca**
 * Schwabe E (2010): Illustrated summary of chiton terminology (Mollusca, Polyplacophora). _Spixiana_, 33 (2) 171-194. https://www.zobodat.at/pdf/Spixiana_033_0171-0194.pdf
@@ -15,11 +15,15 @@ Huang et al. (2022) followed the terminology of body parts from Kensley and Scho
 * Kensley B, Schotte M (1989): Guide to the marine isopod crustaceans of the Caribbean. Washington (DC): Smithsonian Institution Press; p. 308.
 * Lowry JK, Dempsey K (2006): The giant deep-sea scavenger genus Bathynomus (Crustacea, Isopoda, Cirolanidae) in the Indo-West Pacific. In: Richer de Forges B, Justine J-L,editors. Resultats des Campagnes Musortom, Tropical Deep-Sea Benthos, Mém Mus Natl Hist Nat. Paris: Memoires du Museum National d’Histoire Naturelle, Vol. 24. Paris: Publications Scientifiques du Muséum); p. 163–192.
 
-**Methods:**  
+## Methods
+**Study area**   
+EUNIS habitat classification and the EU Habitats Directive Annex I habitat types  
+https://eunis.eea.europa.eu/habitats.jsp  
+  
 Methods for the preparation of chitons for light or scanning electron microscopy are described in Schwabe (2006):  
 Schwabe E (2006): A new species of _Bathylepeta_ Moskalev, 1977 (Mollusca: Gastropoda) from the Weddell Sea, Antarctica. _Zootaxa_, 1297 (1): 37-45. https://doi.org/10.11646/zootaxa.1297.1.4  
 
-**Molecular diagnoses:**  
+**Molecular diagnoses**  
 Huang M-C, Kawai T, Niel L. Bruce NL (2022): A new species of _Bathynomus_ Milne-Edwards, 1879 (Isopoda: Cirolanidae) from the southern Gulf of Mexico with a redescription of _Bathynomus jamesi_ Kou, Chen and Li, 2017 from off Pratas Island, Taiwan, _Journal of Natural History_, 56 (13-16): 885-921. https://doi.org/10.1080/00222933.2022.2086835  
   
 600 randomly selected marine species from WoRMS, described between 2013 and 2017 with metrics extracted from their original descriptions  

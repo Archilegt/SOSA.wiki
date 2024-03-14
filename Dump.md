@@ -1,4 +1,4 @@
-_Last updated: 13.iii.2024_
+_Last updated: 14.iii.2024_
 
 **Terminology - Mollusca**
 * Schwabe E (2010): Illustrated summary of chiton terminology (Mollusca, Polyplacophora). _Spixiana_, 33 (2) 171-194. https://www.zobodat.at/pdf/Spixiana_033_0171-0194.pdf
@@ -19,6 +19,10 @@ Huang et al. (2022) followed the terminology of body parts from Kensley and Scho
 **Study area**   
 EUNIS habitat classification and the EU Habitats Directive Annex I habitat types  
 https://eunis.eea.europa.eu/habitats.jsp  
+  
+EUNIS marine habitat classification review 2022  
+The review of the marine component of the EUNIS habitat classification was initiated in 2014. Marine benthic habitats, marine pelagic and marine ice associated habitats are separated into three distinct groups, each with a separate classification structure. The first major division in the benthic marine part of the EUNIS classification is based on major biological zones (related to depth) and substrate type. Level 3 of the classification reflects the main biogeographical regions of Europe’s seas based on their distinct combinations of salinity and temperature regimes (Arctic, Baltic, Atlantic, Mediterranean and Black Sea). A first review was published in 2019 and an update to this version concerning mostly the Atlantic regional sea is available since March 2022. Crosswalks to Habitats Directive Annex I and to European Red List of Habitats are available while crosswalks to EUNIS marine habitats of version 2012 for the regional seas apart from the Atlantic need to be revisited.  
+https://www.eea.europa.eu/data-and-maps/data/eunis-habitat-classification-1/eunis-marine-habitat-classification-review-2022  
   
 Methods for the preparation of chitons for light or scanning electron microscopy are described in Schwabe (2006):  
 Schwabe E (2006): A new species of _Bathylepeta_ Moskalev, 1977 (Mollusca: Gastropoda) from the Weddell Sea, Antarctica. _Zootaxa_, 1297 (1): 37-45. https://doi.org/10.11646/zootaxa.1297.1.4  

@@ -20,6 +20,12 @@ Huang et al. (2022) followed the terminology of body parts from Kensley and Scho
 NOAA - Layers of the Ocean  
 https://www.noaa.gov/jetstream/ocean/layers-of-ocean  
   
+UICN Habitats Classification Scheme (Version 3.1)  
+https://www.iucnredlist.org/resources/habitat-classification-scheme  
+  
+IIASA Global maps of terrestrial and marine habitat types  
+https://iiasa.ac.at/models-tools-data/global-maps-of-terrestrial-and-marine-habitat-types  
+  
 EUNIS habitat classification and the EU Habitats Directive Annex I habitat types  
 https://eunis.eea.europa.eu/habitats.jsp  
   

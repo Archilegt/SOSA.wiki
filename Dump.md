@@ -1,4 +1,4 @@
-_Last updated: 14.iii.2024_
+_Last updated: 15.iii.2024_
 
 **Terminology - Mollusca**
 * Schwabe E (2010): Illustrated summary of chiton terminology (Mollusca, Polyplacophora). _Spixiana_, 33 (2) 171-194. https://www.zobodat.at/pdf/Spixiana_033_0171-0194.pdf
@@ -16,7 +16,10 @@ Huang et al. (2022) followed the terminology of body parts from Kensley and Scho
 * Lowry JK, Dempsey K (2006): The giant deep-sea scavenger genus Bathynomus (Crustacea, Isopoda, Cirolanidae) in the Indo-West Pacific. In: Richer de Forges B, Justine J-L,editors. Resultats des Campagnes Musortom, Tropical Deep-Sea Benthos, Mém Mus Natl Hist Nat. Paris: Memoires du Museum National d’Histoire Naturelle, Vol. 24. Paris: Publications Scientifiques du Muséum); p. 163–192.
 
 ## Methods
-**Study area**   
+**Study area**  
+NOAA - Layers of the Ocean  
+https://www.noaa.gov/jetstream/ocean/layers-of-ocean  
+  
 EUNIS habitat classification and the EU Habitats Directive Annex I habitat types  
 https://eunis.eea.europa.eu/habitats.jsp  
   

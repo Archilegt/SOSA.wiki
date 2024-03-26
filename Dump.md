@@ -1,9 +1,10 @@
-_Last updated: 15.iii.2024_
+_Last updated: 26.iii.2024_
 
 **Terminology - Mollusca**
 * Schwabe E (2010): Illustrated summary of chiton terminology (Mollusca, Polyplacophora). _Spixiana_, 33 (2) 171-194. https://www.zobodat.at/pdf/Spixiana_033_0171-0194.pdf
   
 **Terminology - Crustacea**
+* Bamber RN, Sheader M (2005): Apseudomorph Tanaidacea (Crustacea: Malacostraca: Peracarida) from shallow waters off Sabah, Malaysia. _Systematics and Biodiversity_, 2, 281–303. https://doi.org/10.1017/S1477200004001495
 * Błażewicz-Paszkowycz M, Bamber RN (2007): New apseudomorph tanaidaceans (Crustacea:  Peracarida: Tanaidacea) from Eastern Australia: Apseudidae, Whiteleggiidae, Metapseudidae and Pagurapseudidae. _Memoirs of Museum Victoria_, 64: 107–148. https://doi.org/10.24199/j.mmv.2007.64.11
 * Esquete P, Cunha MR (2017): The Apseudomorpha (Crustacea: Tanaidacea) of the Gulf of Cadiz and Horseshoe Continental Rise (NE Atlantic): A taxonomic review with new records, species, and ecological data. _Zootaxa_, 4276: 61. https://doi.org/10.11646/zootaxa.4276.1.3
 * Garm A, Watling L (2013): The crustacean integument: setae, setules, and other ornamentation. _Functional morphology and diversity_, 1, pp. 167-198. https://doi.org/10.1093/acprof:osobl/9780195398038.003.0006

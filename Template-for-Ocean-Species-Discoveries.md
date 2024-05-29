@@ -1,6 +1,6 @@
-This wiki is meant to guide the work of the Ocean Species Notes guest editor.  
+This wiki is meant to guide the work of the Ocean Species Discoveries guest editor.  
   
-_Last updated: 3.v.2024_
+_Last updated: 29.v.2024_
 
 ## Standardization of article classification as per the ARPHA Writing Tool options
 **Taxon classification:**

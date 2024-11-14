@@ -27,7 +27,7 @@ Jayawardena, R.S., Hyde, K.D., Wang, S. et al. Fungal diversity notes 1512–161
 Example from Fungal diversity notes: 39 New records; 59 New taxa; Ascomycota; Basidiomycota; Dothideomycetes; Lecanoromycetes; Leotiomycetes; Sordariomycetes; Ustilaginomycotina.
 
 ## Standardization of introduction
-**Subsection "Table of contents":** Added as a subsection of the introduction in the ARPHA BDJ template. It is meant to contain the outline of the classification (taxonomic backbone) of the new species in a given OSN.
+**Subsection "Summary of contents":** Added as a subsection of the introduction in the ARPHA BDJ template. It is meant to contain the outline of the classification (taxonomic backbone) of the new species in a given OSN, as "Classification of the taxa (re-)described in this article" [edit the "(re-)" if inapplicable].
 
 ## Standardization of distributions
 For standardizing distributions, the [Marine Regions gazetteer](https://www.marineregions.org) can be used. Its purpose is to create a standard, relational list of geographic names, coupled with information and maps of the geographic location of these features. It is used for standardizing distribution geounits in the [World Register of Marine Species (WoRMS)](https://www.marinespecies.org).

@@ -1,6 +1,6 @@
 This wiki is meant to guide the work of the Ocean Species Discoveries guest editor.  
   
-_Last updated: 29.v.2024_
+_Last updated: 14.xi.2024_
 
 ## Standardization of article classification as per the ARPHA Writing Tool options
 **Taxon classification:**
@@ -33,4 +33,5 @@ Example from Fungal diversity notes: 39 New records; 59 New taxa; Ascomycota; Ba
 For standardizing distributions, the [Marine Regions gazetteer](https://www.marineregions.org) can be used. Its purpose is to create a standard, relational list of geographic names, coupled with information and maps of the geographic location of these features. It is used for standardizing distribution geounits in the [World Register of Marine Species (WoRMS)](https://www.marinespecies.org).
 
 ## Standardization of plate and figure captions
-Figure number, taxon name, life stage, sex. For individual structures, name of the structure, optional statement on whether they were drawn _in situ_ or dissected/detached, view (AC:subjectOrientation, with care, as the approved standard has known but unresolved issues).
+Figure number, taxon name, life stage, sex. For individual structures, name of the structure, optional statement on whether they were drawn _in situ_ or dissected/detached, view (AC:subjectOrientation, with care, as the approved standard has known but unresolved issues).  
+Prepare all images for upload in the supported formats (JPEG, GIF, and PNG). The maximum image size is 15 MB.

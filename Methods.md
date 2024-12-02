@@ -18,8 +18,8 @@ The review of the marine component of the EUNIS habitat classification was initi
 https://www.eea.europa.eu/data-and-maps/data/eunis-habitat-classification-1/eunis-marine-habitat-classification-review-2022  
   
 ## Collecting methods
-* Anchor dredge: See Sanders HL, Hessler RR, Hampson GR (1965): An introduction to the study of deep-sea benthic faunal assemblages along the Gay Head-Bermuda Transect. Deep-Sea Res., 12: 845–867.
-* Epibenthic sled: First used in the summer of 1964. Very successful in obtaining members of most portions of the fauna in large numbers, particularly successful the epifauna. Hessler RR, Sanders HL (1967): Faunal diversity in the deep-sea. Deep-Sea Res., 14:65–78.
+* Anchor dredge: See Sanders HL, Hessler RR, Hampson GR (1965): An introduction to the study of deep-sea benthic faunal assemblages along the Gay Head-Bermuda Transect. _Deep-Sea Research_, 12: 845–867.
+* Epibenthic sled: First used in the summer of 1964. Very successful in obtaining members of most portions of the fauna in large numbers, particularly successful the epifauna. Hessler RR, Sanders HL (1967): Faunal diversity in the deep-sea. _Deep-Sea Research_, 14: 65–78.
   
 ## Specimens
 **Specimen preparation**  

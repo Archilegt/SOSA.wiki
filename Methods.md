@@ -1,4 +1,4 @@
-_Last updated: 26.iii.2024_
+_Last updated: 03.xii.2024_
 
 ## Study area
 NOAA - Layers of the Ocean  
@@ -21,13 +21,16 @@ https://www.eea.europa.eu/data-and-maps/data/eunis-habitat-classification-1/euni
 * Anchor dredge: See Sanders HL, Hessler RR, Hampson GR (1965): An introduction to the study of deep-sea benthic faunal assemblages along the Gay Head-Bermuda Transect. _Deep-Sea Research_, 12: 845–867.
 * Epibenthic sled: First used in the summer of 1964. Very successful in obtaining members of most portions of the fauna in large numbers, particularly successful the epifauna. Hessler RR, Sanders HL (1967): Faunal diversity in the deep-sea. _Deep-Sea Research_, 14: 65–78.
   
-## Specimens
-**Specimen preparation**  
+## Specimen preparation 
 Methods for the preparation of chitons for light or scanning electron microscopy are described in Schwabe (2006):  
 Schwabe E (2006): A new species of _Bathylepeta_ Moskalev, 1977 (Mollusca: Gastropoda) from the Weddell Sea, Antarctica. _Zootaxa_, 1297 (1): 37-45. https://doi.org/10.11646/zootaxa.1297.1.4  
 
+## Terminology
+**Terminology - Porifera**
+* Łukowiak M, Van Soest R, Klautau M, Pérez T, Pisera A, Tabachnick K (2022): The terminology of sponge spicules. _Journal of Morphology_, 283 (12): 1517–1545. https://doi.org/10.1002/jmor.21520
+
 **Terminology - Mollusca**
-* Schwabe E (2010): Illustrated summary of chiton terminology (Mollusca, Polyplacophora). _Spixiana_, 33 (2) 171-194. https://www.zobodat.at/pdf/Spixiana_033_0171-0194.pdf
+* Schwabe E (2010): Illustrated summary of chiton terminology (Mollusca, Polyplacophora). _Spixiana_, 33 (2): 171-194. https://www.zobodat.at/pdf/Spixiana_033_0171-0194.pdf
   
 **Terminology - Crustacea**
 * Bamber RN, Sheader M (2005): Apseudomorph Tanaidacea (Crustacea: Malacostraca: Peracarida) from shallow waters off Sabah, Malaysia. _Systematics and Biodiversity_, 2 (3): 281–303. https://doi.org/10.1017/S1477200004001495
@@ -43,9 +46,10 @@ Huang et al. (2022) followed the terminology of body parts from Kensley and Scho
 * Kensley B, Schotte M (1989): Guide to the marine isopod crustaceans of the Caribbean. Washington (DC): Smithsonian Institution Press; p. 308.
 * Lowry JK, Dempsey K (2006): The giant deep-sea scavenger genus Bathynomus (Crustacea, Isopoda, Cirolanidae) in the Indo-West Pacific. In: Richer de Forges B, Justine J-L,editors. Resultats des Campagnes Musortom, Tropical Deep-Sea Benthos, Mém Mus Natl Hist Nat. Paris: Memoires du Museum National d’Histoire Naturelle, Vol. 24. Paris: Publications Scientifiques du Muséum); p. 163–192.
 
-**Molecular diagnoses**  
+## Molecular diagnoses
 Huang M-C, Kawai T, Niel L. Bruce NL (2022): A new species of _Bathynomus_ Milne-Edwards, 1879 (Isopoda: Cirolanidae) from the southern Gulf of Mexico with a redescription of _Bathynomus jamesi_ Kou, Chen and Li, 2017 from off Pratas Island, Taiwan, _Journal of Natural History_, 56 (13-16): 885-921. https://doi.org/10.1080/00222933.2022.2086835  
   
+## Miscellanea
 600 randomly selected marine species from WoRMS, described between 2013 and 2017 with metrics extracted from their original descriptions  
 https://www.vliz.be/nl/imis?dasid=8195&doiid=779  
   

@@ -22,8 +22,7 @@ https://www.eea.europa.eu/data-and-maps/data/eunis-habitat-classification-1/euni
 * Epibenthic sled: First used in the summer of 1964. Very successful in obtaining members of most portions of the fauna in large numbers, particularly successful the epifauna. Hessler RR, Sanders HL (1967): Faunal diversity in the deep-sea. _Deep-Sea Research_, 14: 65–78.
   
 ## Specimen preparation 
-Methods for the preparation of chitons for light or scanning electron microscopy are described in Schwabe (2006):  
-Schwabe E (2006): A new species of _Bathylepeta_ Moskalev, 1977 (Mollusca: Gastropoda) from the Weddell Sea, Antarctica. _Zootaxa_, 1297 (1): 37-45. https://doi.org/10.11646/zootaxa.1297.1.4  
+* Schwabe E (2006): A new species of _Bathylepeta_ Moskalev, 1977 (Mollusca: Gastropoda) from the Weddell Sea, Antarctica. _Zootaxa_, 1297 (1): 37-45. https://doi.org/10.11646/zootaxa.1297.1.4 [Contains methods for the preparation of chitons for light or scanning electron microscopy.]
 
 ## Terminology
 **Terminology - Porifera**
@@ -37,7 +36,7 @@ Schwabe E (2006): A new species of _Bathylepeta_ Moskalev, 1977 (Mollusca: Gastr
 * Błażewicz-Paszkowycz M, Bamber RN (2007): New apseudomorph tanaidaceans (Crustacea:  Peracarida: Tanaidacea) from Eastern Australia: Apseudidae, Whiteleggiidae, Metapseudidae and Pagurapseudidae. _Memoirs of Museum Victoria_, 64: 107–148. https://doi.org/10.24199/j.mmv.2007.64.11
 * Esquete P, Cunha MR (2017): The Apseudomorpha (Crustacea: Tanaidacea) of the Gulf of Cadiz and Horseshoe Continental Rise (NE Atlantic): A taxonomic review with new records, species, and ecological data. _Zootaxa_, 4276: 61. https://doi.org/10.11646/zootaxa.4276.1.3
 * Garm A, Watling L (2013): The crustacean integument: setae, setules, and other ornamentation. _Functional morphology and diversity_, 1, pp. 167-198. https://doi.org/10.1093/acprof:osobl/9780195398038.003.0006
-* Wolff T (1962): The systematics and biology of bathyal and abyssal Isopoda Asellota. Galathea Rep., 6:1–320. [Uses Roman numerals to refer to limbs and Arabic numerals for body segments.]
+* Wolff T (1962): The systematics and biology of bathyal and abyssal Isopoda Asellota. _Galathea Report_, 6: 1–320. [Uses Roman numerals to refer to limbs and Arabic numerals for body segments.]
   
 Huang et al. (2022) followed the terminology of body parts from Kensley and Schotte (1989), Keable (2006), Lowry and Dempsey (2006), and Bruce (2009) when (re)describing _Bathynomus_ spp. (Isopoda: Cirolanidae).  
 * Bruce NL (2009): The marine fauna of New Zealand: Isopoda, Aegidae (Crustacea). Wellington: NIWA Biodiversity Memoir. 122:1–252.

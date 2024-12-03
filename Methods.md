@@ -33,6 +33,8 @@ https://www.eea.europa.eu/data-and-maps/data/eunis-habitat-classification-1/euni
   
 **Terminology - Crustacea**
 * Martin JW, Pentcheff ND, Striley D, Perrodin C, Wall AR, Wall J, Zieba J (Eds.). **Crustacea Glossary**. Crustacea Department, Natural History Museum of Los Angeles County. Accessed: [date]. URL: https://research.nhm.org/glossary
+* McLaughlin PA (1980): **Comparative morphology of Recent Crustacea**. W. H. Freeman and Company, San Francisco. [General crustacean morphology]
+* Moore RC, McCormick L (1969): **General features of Crustacea**. In: Moore RC (Ed.). Treatise on Invertebrate Paleontology, Part R, Arthropoda 4. Geological Society of America and University of Kansas Press, Lawrence. [General crustacean glossary, probably the most comprehensive available anywhere]
 * Bamber RN, Sheader M (2005): Apseudomorph Tanaidacea (Crustacea: Malacostraca: Peracarida) from shallow waters off Sabah, Malaysia. _Systematics and Biodiversity_, 2 (3): 281–303. https://doi.org/10.1017/S1477200004001495
 * Błażewicz-Paszkowycz M, Bamber RN (2007): New apseudomorph tanaidaceans (Crustacea:  Peracarida: Tanaidacea) from Eastern Australia: Apseudidae, Whiteleggiidae, Metapseudidae and Pagurapseudidae. _Memoirs of Museum Victoria_, 64: 107–148. https://doi.org/10.24199/j.mmv.2007.64.11
 * Esquete P, Cunha MR (2017): The Apseudomorpha (Crustacea: Tanaidacea) of the Gulf of Cadiz and Horseshoe Continental Rise (NE Atlantic): A taxonomic review with new records, species, and ecological data. _Zootaxa_, 4276: 61–95. https://doi.org/10.11646/zootaxa.4276.1.3

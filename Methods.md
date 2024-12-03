@@ -46,7 +46,7 @@ Huang et al. (2022) followed the terminology of body parts from Kensley and Scho
 * Lowry JK, Dempsey K (2006): The giant deep-sea scavenger genus Bathynomus (Crustacea, Isopoda, Cirolanidae) in the Indo-West Pacific. In: Richer de Forges B, Justine J-L,editors. Resultats des Campagnes Musortom, Tropical Deep-Sea Benthos, Mém Mus Natl Hist Nat. Paris: Memoires du Museum National d’Histoire Naturelle, Vol. 24. Paris: Publications Scientifiques du Muséum; p. 163–192.
 
 ## Molecular diagnoses
-Huang M-C, Kawai T, Bruce NL (2022): A new species of _Bathynomus_ Milne-Edwards, 1879 (Isopoda: Cirolanidae) from the southern Gulf of Mexico with a redescription of _Bathynomus jamesi_ Kou, Chen and Li, 2017 from off Pratas Island, Taiwan, _Journal of Natural History_, 56 (13-16): 885–921. https://doi.org/10.1080/00222933.2022.2086835  
+* Huang M-C, Kawai T, Bruce NL (2022): A new species of _Bathynomus_ Milne-Edwards, 1879 (Isopoda: Cirolanidae) from the southern Gulf of Mexico with a redescription of _Bathynomus jamesi_ Kou, Chen and Li, 2017 from off Pratas Island, Taiwan, _Journal of Natural History_, 56 (13-16): 885–921. https://doi.org/10.1080/00222933.2022.2086835  
   
 ## Miscellanea
 600 randomly selected marine species from WoRMS, described between 2013 and 2017 with metrics extracted from their original descriptions  

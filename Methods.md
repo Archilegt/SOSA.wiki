@@ -47,7 +47,7 @@ Huang et al. (2022) followed the terminology of body parts from Kensley and Scho
 * Lowry JK, Dempsey K (2006): The giant deep-sea scavenger genus Bathynomus (Crustacea, Isopoda, Cirolanidae) in the Indo-West Pacific. In: Richer de Forges B, Justine J-L,editors. Resultats des Campagnes Musortom, Tropical Deep-Sea Benthos, Mém Mus Natl Hist Nat. Paris: Memoires du Museum National d’Histoire Naturelle, Vol. 24. Paris: Publications Scientifiques du Muséum; p. 163–192.
 
 #### Tanaidacea
-* Larsen K (2003): Proposed New Standardized Anatomical Terminology for the Tanaidacea (Peracarida). _Journal of Crustacean Biology_, 23 (3): 644–661. https://doi.org/10.1651/C-2363
+* Larsen K (2003): **Proposed New Standardized Anatomical Terminology for the Tanaidacea (Peracarida)**. _Journal of Crustacean Biology_, 23 (3): 644–661. https://doi.org/10.1651/C-2363
 * Bamber RN, Sheader M (2005): Apseudomorph Tanaidacea (Crustacea: Malacostraca: Peracarida) from shallow waters off Sabah, Malaysia. _Systematics and Biodiversity_, 2 (3): 281–303. https://doi.org/10.1017/S1477200004001495
 * Błażewicz-Paszkowycz M, Bamber RN (2007): New apseudomorph tanaidaceans (Crustacea:  Peracarida: Tanaidacea) from Eastern Australia: Apseudidae, Whiteleggiidae, Metapseudidae and Pagurapseudidae. _Memoirs of Museum Victoria_, 64: 107–148. https://doi.org/10.24199/j.mmv.2007.64.11
 * Esquete P, Cunha MR (2017): The Apseudomorpha (Crustacea: Tanaidacea) of the Gulf of Cadiz and Horseshoe Continental Rise (NE Atlantic): A taxonomic review with new records, species, and ecological data. _Zootaxa_, 4276: 61–95. https://doi.org/10.11646/zootaxa.4276.1.3

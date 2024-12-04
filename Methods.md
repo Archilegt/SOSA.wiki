@@ -42,7 +42,7 @@ https://www.eea.europa.eu/data-and-maps/data/eunis-habitat-classification-1/euni
 Huang et al. (2022) followed the terminology of body parts from Kensley and Schotte (1989), Keable (2006), Lowry and Dempsey (2006), and Bruce (2009) when (re)describing _Bathynomus_ spp. (Isopoda: Cirolanidae).  
 * Bruce NL (2009): The marine fauna of New Zealand: Isopoda, Aegidae (Crustacea). Wellington: NIWA Biodiversity Memoir. 122:1–252.
 * Huang M-C, Kawai T, Bruce NL (2022): A new species of Bathynomus Milne-Edwards, 1879 (Isopoda: Cirolanidae) from the southern Gulf of Mexico with a redescription of Bathynomus jamesi Kou, Chen and Li, 2017 from off Pratas Island, Taiwan, _Journal of Natural History_, 56 (13-16): 885-921. https://doi.org/10.1080/00222933.2022.2086835
-* Keable SJ. 2006. Taxonomic revision of Natatolana (Crustacea: Isopoda: Cirolanidae). _Rec Aust Mus._, 58 (2) :133–244. https://doi.org/10.3853/j.0067-1975.58.2006.1469
+* Keable SJ (2006): Taxonomic revision of Natatolana (Crustacea: Isopoda: Cirolanidae). _Records of the Australian Museum_, 58 (2): 133–244. https://doi.org/10.3853/j.0067-1975.58.2006.1469
 * Kensley B, Schotte M (1989): Guide to the marine isopod crustaceans of the Caribbean. Washington (DC): Smithsonian Institution Press; p. 308.
 * Lowry JK, Dempsey K (2006): The giant deep-sea scavenger genus Bathynomus (Crustacea, Isopoda, Cirolanidae) in the Indo-West Pacific. In: Richer de Forges B, Justine J-L,editors. Resultats des Campagnes Musortom, Tropical Deep-Sea Benthos, Mém Mus Natl Hist Nat. Paris: Memoires du Museum National d’Histoire Naturelle, Vol. 24. Paris: Publications Scientifiques du Muséum; p. 163–192.
 

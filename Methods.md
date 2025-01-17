@@ -20,6 +20,7 @@ https://www.eea.europa.eu/data-and-maps/data/eunis-habitat-classification-1/euni
 ## Collecting methods
 * Anchor dredge: See Sanders HL, Hessler RR, Hampson GR (1965): An introduction to the study of deep-sea benthic faunal assemblages along the Gay Head-Bermuda Transect. _Deep-Sea Research_, 12: 845–867.
 * Epibenthic sled: First used in the summer of 1964. Very successful in obtaining members of most portions of the fauna in large numbers, particularly successful the epifauna. Hessler RR, Sanders HL (1967): Faunal diversity in the deep-sea. _Deep-Sea Research_, 14: 65–78.
+* Van Veen grabber: Invented by the Dutch engineer Johan van Veen in 1933. Van Veen, Johan (1936). Onderzoekingen in de hoofden in verband met de gesteldheid van de Nederlandsche kust. Den Haag: Algemene Landsdrukkerij. p. 165. https://resolver.kb.nl/resolve?urn=MMKB06:000002099:00239
   
 ## Specimen preparation 
 * Schwabe E (2006): A new species of _Bathylepeta_ Moskalev, 1977 (Mollusca: Gastropoda) from the Weddell Sea, Antarctica. _Zootaxa_, 1297 (1): 37–45. https://doi.org/10.11646/zootaxa.1297.1.4 [Contains methods for the preparation of chitons for light or scanning electron microscopy.]

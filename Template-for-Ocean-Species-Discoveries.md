@@ -40,7 +40,7 @@ For standardizing distributions, the [Marine Regions gazetteer](https://www.mari
 * Use abbreviations for structures and arrows to point at them if needed/desired.
 * Add simple scale bars to the figures but do not add text to the scale bars.
 ### Captions
-* In the plate/figure captions, add taxon name, life stage, sex, type status, and catalogue number of the illustrated specimen. Example: _Pseudionella pumulaensis_ Williams & Landschoff, **sp. nov.**, adult female holotype (SAMC A096401). A. Habitus, dorsal view.
-* For individual structures, add the name of the structure, an optional statement on whether they were drawn _in situ_ or dissected/detached, and the view. For the view, check [AC:subjectOrientation](https://ac.tdwg.org/orient/) (with care, as the approved standard has known but unresolved issues). Example: E. Right antennule, antenna and mouthparts, ventral view.
+* In the plate/figure captions, add taxon name, life stage, sex, type status, and catalogue number of the illustrated specimen. Example: _Pseudionella pumulaensis_ Williams & Landschoff, **sp. nov.**, adult female holotype (SAMC A096401). **A.** Habitus, dorsal view.
+* For individual structures, add the name of the structure, an optional statement on whether they were drawn _in situ_ or dissected/detached, and the view. For the view, check [AC:subjectOrientation](https://ac.tdwg.org/orient/) (with care, as the approved standard has known but unresolved issues). Example: **E.** Right antennule, antenna and mouthparts, ventral view.
 * List all abbreviations used in the plates/figures in the corresponding captions. Example: Abbreviations: A1 = antennula, A2 = antenna, Mo = mouthparts, Pl1–Pl5 = pleomeres 1–5, U = uropod.
 * Provide the scale bar measurements in the captions. Example: Scale bars: 500 µm (A, B), 250 µm (C, D, F, G), 50 µm (E, H–J).

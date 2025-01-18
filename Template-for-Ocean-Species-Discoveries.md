@@ -33,9 +33,14 @@ Example from Fungal diversity notes: 39 New records; 59 New taxa; Ascomycota; Ba
 For standardizing distributions, the [Marine Regions gazetteer](https://www.marineregions.org) can be used. Its purpose is to create a standard, relational list of geographic names, coupled with information and maps of the geographic location of these features. It is used for standardizing distribution geounits in the [World Register of Marine Species (WoRMS)](https://www.marinespecies.org).
 
 ## Standardization of plate and figure captions
-* Images for upload must be in the supported formats (JPEG, GIF, and PNG).
-* The maximum image size is 15 MB.
+### Plates and figures
+* Files for upload must be in the supported formats (JPEG, GIF, and PNG).
+* The maximum file size is 15 MB.
 * Use numbers for the plates and individual figures. Use capital letters for figures in a plate.
-* Add simple scale bars to the figures but do not add text to the scale bars. Provide the scale bar measurements in the figure captions.
-* In the figure captions, add taxon name, life stage, sex, type status, and catalogue number of the specimen.
-* For individual structures, add the name of the structure, an optional statement on whether they were drawn _in situ_ or dissected/detached, and the view. For the view, check [AC:subjectOrientation](https://ac.tdwg.org/orient/) (with care, as the approved standard has known but unresolved issues).  
+* Use abbreviations for structures and arrows to point at them if needed/desired.
+* Add simple scale bars to the figures but do not add text to the scale bars.
+### Captions
+* In the plate/figure captions, add taxon name, life stage, sex, type status, and catalogue number of the illustrated specimen.
+* For individual structures, add the name of the structure, an optional statement on whether they were drawn _in situ_ or dissected/detached, and the view. For the view, check [AC:subjectOrientation](https://ac.tdwg.org/orient/) (with care, as the approved standard has known but unresolved issues).
+* List all abbreviations in the captions. Example: Abbreviations: A1 = antennula, A2 = antenna, Mo = mouthparts, Pl1–Pl5 = pleomeres 1–5, U = uropod.
+* Provide the scale bar measurements in the captions. Example: Scale bars: 500 µm (A, B), 250 µm (C, D, F, G), 50 µm (E, H–J). 

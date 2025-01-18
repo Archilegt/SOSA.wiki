@@ -33,5 +33,9 @@ Example from Fungal diversity notes: 39 New records; 59 New taxa; Ascomycota; Ba
 For standardizing distributions, the [Marine Regions gazetteer](https://www.marineregions.org) can be used. Its purpose is to create a standard, relational list of geographic names, coupled with information and maps of the geographic location of these features. It is used for standardizing distribution geounits in the [World Register of Marine Species (WoRMS)](https://www.marinespecies.org).
 
 ## Standardization of plate and figure captions
-Figure number, taxon name, life stage, sex. For individual structures, name of the structure, optional statement on whether they were drawn _in situ_ or dissected/detached, view (AC:subjectOrientation, with care, as the approved standard has known but unresolved issues).  
-Prepare all images for upload in the supported formats (JPEG, GIF, and PNG). The maximum image size is 15 MB.
+* Images for upload must be in the supported formats (JPEG, GIF, and PNG).
+* The maximum image size is 15 MB.
+* Use numbers for the plates and individual figures. Use capital letters for figures in a plate.
+* Add simple scale bars to the figures but do not add text to the scale bars. Provide the scale bar measurements in the figure captions.
+* In the figure captions, add taxon name, life stage, sex, type status, and catalogue number of the specimen.
+* For individual structures, add the name of the structure, an optional statement on whether they were drawn _in situ_ or dissected/detached, and the view. For the view, check [AC:subjectOrientation](https://ac.tdwg.org/orient/) (with care, as the approved standard has known but unresolved issues).  

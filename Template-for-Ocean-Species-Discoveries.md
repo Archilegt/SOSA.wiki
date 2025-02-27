@@ -46,7 +46,7 @@ For standardizing distributions, the [Marine Regions gazetteer](https://www.mari
 * Provide the scale bar measurements in the captions. Example: Scale bars: 500 µm (A, B), 250 µm (C, D, F, G), 50 µm (E, H–J).
 
 ## References
-* List the references in **alphabetical order**.
+* List the references in alphabetical order.
 * Check that all the citations in the text are listed as references and vice-versa.
 * For articles, give not just the volume number but also the issue number if existing.
 * Add DOIs, or Biodiversity Heritage Library permanent URLs, or ResearchGate URLs, or any other hyperlink pointing to an online repository where the referred work can be found.

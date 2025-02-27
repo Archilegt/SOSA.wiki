@@ -1,6 +1,6 @@
 This wiki is meant to guide the work of the Ocean Species Discoveries guest editor.  
   
-_Last updated: 14.xi.2024_
+_Last updated: 27.ii.2025_
 
 ## Standardization of article classification as per the ARPHA Writing Tool options
 **Taxon classification:**
@@ -44,3 +44,9 @@ For standardizing distributions, the [Marine Regions gazetteer](https://www.mari
 * For individual structures, add the name of the structure, an optional statement on whether they were drawn _in situ_ or dissected/detached, and the view. For the view, check [AC:subjectOrientation](https://ac.tdwg.org/orient/) (with care, as the approved standard has known but unresolved issues). Example: **E.** Right antennule, antenna and mouthparts, ventral view.
 * List all abbreviations used in the plates/figures in the corresponding captions. Example: Abbreviations: A1 = antennula, A2 = antenna, Mo = mouthparts, Pl1–Pl5 = pleomeres 1–5, U = uropod.
 * Provide the scale bar measurements in the captions. Example: Scale bars: 500 µm (A, B), 250 µm (C, D, F, G), 50 µm (E, H–J).
+
+## References
+* List the references in **alphabetical order**.
+* Check that all the citations in the text are listed as references and vice-versa.
+* For articles, give not just the volume number but also the issue number if existing.
+* Add DOIs, or Biodiversity Heritage Library permanent URLs, or ResearchGate URLs, or any other hyperlink pointing to an online repository where the referred work can be found.

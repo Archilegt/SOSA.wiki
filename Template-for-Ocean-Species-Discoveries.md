@@ -36,7 +36,7 @@ For standardizing distributions, the [Marine Regions gazetteer](https://www.mari
 ### Plates and figures
 * Files for upload must be in the supported formats (JPEG, GIF, and PNG).
 * The maximum file size is 15 MB.
-* Use numbers for the plates and individual figures. Use capital letters for figures in a plate.
+* Use consecutive numbers (1, 2, 3...) for the plates and individual figures. Use consecutive capital letters (A, B, C...) for figures in a plate.
 * Use abbreviations for structures and arrows to point at them if needed/desired.
 * Add simple scale bars to the figures but do not add text to the scale bars.
 ### Captions

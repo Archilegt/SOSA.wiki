@@ -1,6 +1,6 @@
 This wiki is meant to guide the work of the Ocean Species Discoveries guest editor.  
   
-_Last updated: 27.ii.2025_
+_Last updated: 28.ii.2025_
 
 ## Standardization of article classification as per the ARPHA Writing Tool options
 **Taxon classification:**
@@ -48,5 +48,5 @@ For standardizing distributions, the [Marine Regions gazetteer](https://www.mari
 ## References
 * List the references in alphabetical order.
 * Check that all the citations in the text are listed as references and vice-versa.
-* For articles, give not just the volume number but also the issue number if existing.
+* For articles, give not just the journal volume number but also the issue number if existing.
 * Add DOIs, or Biodiversity Heritage Library permanent URLs, or ResearchGate URLs, or any other hyperlink pointing to an online repository where the referred work can be found.
